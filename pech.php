@@ -6,4 +6,4 @@ guess = int(input("ทายตัวเลขระหว่าง 1 ถึง 
 if guess == secret:
     print("ถูกต้อง!")
 else:
-    print(f"ผิด! คำตอบคือถูกต้องที่สุด {secret}")
+    print(f"ผิด! คำตอบคือถูกต้องที่สุดxxx {secret}")
